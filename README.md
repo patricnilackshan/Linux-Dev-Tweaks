@@ -24,3 +24,13 @@ A curated collection of tweaks, tools, and guides for Fedora and Ubuntu users.
 
 1. 🖥️ [Ubuntu GUI Desktop Environment for WSL2](https://github.com/patricnilackshan/linux/tree/main/Ubuntu/WSL)  
     Set up a full GUI desktop for Ubuntu WSL2.  
+
+---
+
+## 🐳 General Linux Fixes
+
+1. 🔗 Docker Socket Link Fix
+   If Docker fails to connect to the daemon, create a symbolic link to the Docker socket:
+     ```bash
+     sudo ln -s /home/$(whoami)/.docker/desktop/docker.sock /var/run/docker.sock
+     ```
