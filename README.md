@@ -56,8 +56,8 @@ A personal knowledge base of fixes and tools collected while running Linux as a 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/linux-dev-tweaks.git
-cd linux-dev-tweaks
+git clone https://github.com/patricnilackshan/Linux-Dev-Tweaks.git
+cd Linux-Dev-Tweaks
 
 # Clip 2 QR
 cd fedora/clip-2-qr
@@ -74,7 +74,7 @@ The guides (NVIDIA, Tweaks, WSL) are documentation only; follow the README in ea
 ## Project Structure
 
 ```
-linux-dev-tweaks/
+Linux-Dev-Tweaks/
 ├── fedora/
 │   ├── clip-2-qr/                       # clip2qr.py + requirements.txt
 │   ├── gnome-weather-location-adder/    # AddLocationToGnomeWeather.sh

@@ -16,8 +16,8 @@ Clip2QR is a simple Python script that converts text from your clipboard into a 
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/patricnilackshan/linux-dev-tweaks.git
-    cd linux-dev-tweaks/fedora/clip-2-qr
+    git clone https://github.com/patricnilackshan/Linux-Dev-Tweaks.git
+    cd Linux-Dev-Tweaks/fedora/clip-2-qr
     ```
 
 2. **Install the dependencies**:
