@@ -1,36 +1,93 @@
-# 🌐 Linux Resources
+<div align="center">
 
-A curated collection of tweaks, tools, and guides for Fedora and Ubuntu users.
+# Linux Dev Tweaks
 
----
+A curated collection of scripts, tweaks and step-by-step guides for setting up and optimizing Fedora and Ubuntu developer workstations.
 
-## 🚀 Fedora Resources
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-1. 📱 [Clip 2 QR](https://github.com/patricnilackshan/linux/tree/main/Fedora/Clip_2_QR)  
-    Convert clipboard content into QR codes.  
+</div>
 
-2. 🌦️ [GNOME Weather Location Adder](https://github.com/patricnilackshan/linux/tree/main/Fedora/GNOME_Weather_Location_Adder)  
-    Add custom locations to GNOME Weather.  
+## Overview
 
-3. 🖥️ [NVIDIA Driver with Secure Boot](https://github.com/patricnilackshan/linux/tree/main/Fedora/NVIDIA_Driver_with_SecureBoot)  
-    Guide to install NVIDIA drivers on Fedora.  
+A personal knowledge base of fixes and tools collected while running Linux as a daily development machine. It combines two small utilities (a Python clipboard-to-QR tool and a Bash script for GNOME Weather) with documented procedures for common setup problems such as signing NVIDIA drivers for Secure Boot and running a full Ubuntu desktop inside WSL2.
 
-4. ⚙️ [Tweaks](https://github.com/patricnilackshan/linux/tree/main/Fedora/Tweaks)  
-    Tools for optimizing Fedora.  
+## Features
 
----
+### Fedora
 
-## 💻 Ubuntu Resources
+- **[Clip 2 QR](Fedora/Clip_2_QR)** — Python script that turns the current clipboard text into a QR code shown in a Tkinter window, for quick computer-to-phone transfer.
+- **[GNOME Weather Location Adder](Fedora/GNOME_Weather_Location_Adder)** — Bash script that looks up a place with OpenStreetMap Nominatim and adds it to GNOME Weather (system or Flatpak install) when the app's own search finds nothing.
+- **[NVIDIA Driver with Secure Boot](Fedora/NVIDIA_Driver_with_SecureBoot)** — step-by-step guide to installing and signing NVIDIA drivers on Fedora with Secure Boot enabled (MOK enrollment).
+- **[Tweaks](Fedora/Tweaks)** — faster DNF downloads, cleaning logs and old kernels, Wine Bottles, VLC codecs, fractional scaling, volume above 100%, removing bloatware, GNOME extensions, and installing Java JDK, Node.js, C++ tools and MongoDB.
 
-1. 🖥️ [Ubuntu GUI Desktop Environment for WSL2](https://github.com/patricnilackshan/linux/tree/main/Ubuntu/WSL)  
-    Set up a full GUI desktop for Ubuntu WSL2.  
+### Ubuntu
 
----
+- **[Ubuntu GUI Desktop for WSL2](Ubuntu/WSL)** — enable systemd in WSL2, install a minimal or full Ubuntu desktop, and display it on Windows using X11 forwarding with X410.
 
-## 🐳 General Linux Fixes
+### General Linux fixes
 
-1. 🔗 Docker Socket Link Fix
-   If Docker fails to connect to the daemon, create a symbolic link to the Docker socket:
-     ```bash
-     sudo ln -s /home/$(whoami)/.docker/desktop/docker.sock /var/run/docker.sock
-     ```
+- **Docker socket link fix** — if Docker fails to connect to the daemon (Docker Desktop on Linux), create a symbolic link to the Docker socket:
+
+  ```bash
+  sudo ln -s /home/$(whoami)/.docker/desktop/docker.sock /var/run/docker.sock
+  ```
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Distributions | Fedora, Ubuntu (including WSL2) |
+| Scripting | Bash, Python 3 |
+| Python libraries | `qrcode`, `pyperclip`, Tkinter |
+| External services | OpenStreetMap Nominatim API (via `curl`) |
+
+## Getting Started
+
+### Prerequisites
+- A Fedora or Ubuntu system (see each guide for specifics)
+- Python 3 and pip (for Clip 2 QR)
+- `curl` and GNOME Weather (for the location adder)
+
+### Installation & Run
+```bash
+git clone https://github.com/patricnilackshan/Linux-Dev-Tweaks.git
+cd Linux-Dev-Tweaks
+
+# Clip 2 QR
+cd Fedora/Clip_2_QR
+pip install -r requirements.txt
+python3 clip2qr.py
+
+# GNOME Weather Location Adder
+cd ../GNOME_Weather_Location_Adder
+bash AddLocationToGnomeWeather.sh "Colombo"
+```
+
+The guides (NVIDIA, Tweaks, WSL) are documentation only; follow the README in each folder.
+
+## Project Structure
+
+```
+Linux-Dev-Tweaks/
+├── Fedora/
+│   ├── Clip_2_QR/                       # clip2qr.py + requirements.txt
+│   ├── GNOME_Weather_Location_Adder/    # AddLocationToGnomeWeather.sh
+│   ├── NVIDIA_Driver_with_SecureBoot/   # guide + images/
+│   └── Tweaks/                          # Fedora tweaks and dev-tool installs
+└── Ubuntu/
+    └── WSL/                             # Ubuntu GUI desktop on WSL2 guide
+```
+
+## License
+
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+
+## Author
+
+**Patric Nilackshan** — [GitHub](https://github.com/patricnilackshan) · [LinkedIn](https://linkedin.com/in/patricnilackshan)
