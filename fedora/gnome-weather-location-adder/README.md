@@ -21,8 +21,8 @@ This script uses OpenStreetMap's Nominatim service to find and add custom locati
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/patricnilackshan/Linux-Dev-Tweaks.git
-    cd Fedora/GNOME_Weather_Location_Adder
+    git clone https://github.com/patricnilackshan/linux-dev-tweaks.git
+    cd linux-dev-tweaks/fedora/gnome-weather-location-adder
     ```
 
 2. **Make the script executable**:

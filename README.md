@@ -21,14 +21,14 @@ A personal knowledge base of fixes and tools collected while running Linux as a 
 
 ### Fedora
 
-- **[Clip 2 QR](Fedora/Clip_2_QR)** — Python script that turns the current clipboard text into a QR code shown in a Tkinter window, for quick computer-to-phone transfer.
-- **[GNOME Weather Location Adder](Fedora/GNOME_Weather_Location_Adder)** — Bash script that looks up a place with OpenStreetMap Nominatim and adds it to GNOME Weather (system or Flatpak install) when the app's own search finds nothing.
-- **[NVIDIA Driver with Secure Boot](Fedora/NVIDIA_Driver_with_SecureBoot)** — step-by-step guide to installing and signing NVIDIA drivers on Fedora with Secure Boot enabled (MOK enrollment).
-- **[Tweaks](Fedora/Tweaks)** — faster DNF downloads, cleaning logs and old kernels, Wine Bottles, VLC codecs, fractional scaling, volume above 100%, removing bloatware, GNOME extensions, and installing Java JDK, Node.js, C++ tools and MongoDB.
+- **[Clip 2 QR](fedora/clip-2-qr)** — Python script that turns the current clipboard text into a QR code shown in a Tkinter window, for quick computer-to-phone transfer.
+- **[GNOME Weather Location Adder](fedora/gnome-weather-location-adder)** — Bash script that looks up a place with OpenStreetMap Nominatim and adds it to GNOME Weather (system or Flatpak install) when the app's own search finds nothing.
+- **[NVIDIA Driver with Secure Boot](fedora/nvidia-driver-with-secure-boot)** — step-by-step guide to installing and signing NVIDIA drivers on Fedora with Secure Boot enabled (MOK enrollment).
+- **[Tweaks](fedora/tweaks)** — faster DNF downloads, cleaning logs and old kernels, Wine Bottles, VLC codecs, fractional scaling, volume above 100%, removing bloatware, GNOME extensions, and installing Java JDK, Node.js, C++ tools and MongoDB.
 
 ### Ubuntu
 
-- **[Ubuntu GUI Desktop for WSL2](Ubuntu/WSL)** — enable systemd in WSL2, install a minimal or full Ubuntu desktop, and display it on Windows using X11 forwarding with X410.
+- **[Ubuntu GUI Desktop for WSL2](ubuntu/wsl)** — enable systemd in WSL2, install a minimal or full Ubuntu desktop, and display it on Windows using X11 forwarding with X410.
 
 ### General Linux fixes
 
@@ -56,16 +56,16 @@ A personal knowledge base of fixes and tools collected while running Linux as a 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/Linux-Dev-Tweaks.git
-cd Linux-Dev-Tweaks
+git clone https://github.com/patricnilackshan/linux-dev-tweaks.git
+cd linux-dev-tweaks
 
 # Clip 2 QR
-cd Fedora/Clip_2_QR
+cd fedora/clip-2-qr
 pip install -r requirements.txt
 python3 clip2qr.py
 
 # GNOME Weather Location Adder
-cd ../GNOME_Weather_Location_Adder
+cd ../gnome-weather-location-adder
 bash AddLocationToGnomeWeather.sh "Colombo"
 ```
 
@@ -74,14 +74,14 @@ The guides (NVIDIA, Tweaks, WSL) are documentation only; follow the README in ea
 ## Project Structure
 
 ```
-Linux-Dev-Tweaks/
-├── Fedora/
-│   ├── Clip_2_QR/                       # clip2qr.py + requirements.txt
-│   ├── GNOME_Weather_Location_Adder/    # AddLocationToGnomeWeather.sh
-│   ├── NVIDIA_Driver_with_SecureBoot/   # guide + images/
-│   └── Tweaks/                          # Fedora tweaks and dev-tool installs
-└── Ubuntu/
-    └── WSL/                             # Ubuntu GUI desktop on WSL2 guide
+linux-dev-tweaks/
+├── fedora/
+│   ├── clip-2-qr/                       # clip2qr.py + requirements.txt
+│   ├── gnome-weather-location-adder/    # AddLocationToGnomeWeather.sh
+│   ├── nvidia-driver-with-secure-boot/  # guide + images/
+│   └── tweaks/                          # Fedora tweaks and dev-tool installs
+└── ubuntu/
+    └── wsl/                             # Ubuntu GUI desktop on WSL2 guide
 ```
 
 ## License
